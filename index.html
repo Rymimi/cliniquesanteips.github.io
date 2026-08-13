@@ -335,11 +335,14 @@
   <div class="holiday-modal">
     <div class="holiday-modal-top">
       <button class="holiday-modal-close" onclick="closeHolidayModal()" aria-label="Fermer">×</button>
-      <div class="holiday-modal-flag">🇨🇦</div>
-      <h3>Fermeture pour la <em>fête du Canada</em></h3>
+      <div class="holiday-modal-flag">☀️</div>
+      <div style="color:white;font-size:22px;font-weight:700;margin-bottom:0;">Vacances estivales</div>
     </div>
     <div class="holiday-modal-body">
-      <p>Nous sommes fermés du mercredi 1er juillet au samedi 4 juillet inclusivement. Notre équipe sera de retour le lundi 6 juillet 2026. Pour toute urgence, veuillez consulter les ressources d'urgence appropriées.</p>
+      <p style="text-align:left;font-size:14px;">Clinique Santé IPS sera fermée pour les vacances d'été et sera de retour le lundi 31 août 2026.<br><br>
+      Vous pouvez dès maintenant prendre rendez-vous pour la rentrée grâce à notre service de réservation en ligne.<br><br>
+      Les courriels reçus pendant la fermeture seront traités à notre retour.<br><br>
+      Pour toute situation nécessitant une attention immédiate, veuillez communiquer avec Info-Santé au <strong>811</strong>. En cas d'urgence, composez le <strong>911</strong> ou présentez-vous à l'urgence.</p>
       <button class="holiday-modal-btn" onclick="closeHolidayModal()">J'ai compris</button>
     </div>
   </div>
@@ -886,12 +889,12 @@
 
 
   function closeHolidayModal() {
-    try { localStorage.setItem('holiday-modal-closed', 'true'); } catch(e) {}
+    try { localStorage.setItem('holiday-summer-2026', 'true'); } catch(e) {}
     var o = document.getElementById('holiday-overlay');
     if (o) o.classList.remove('show');
   }
   try {
-    if (!localStorage.getItem('holiday-modal-closed')) {
+    if (!localStorage.getItem('holiday-summer-2026')) {
       setTimeout(function() {
         var o = document.getElementById('holiday-overlay');
         if (o) o.classList.add('show');

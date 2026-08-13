@@ -335,11 +335,14 @@
   <div class="holiday-modal">
     <div class="holiday-modal-top">
       <button class="holiday-modal-close" onclick="closeHolidayModal()" aria-label="Close">×</button>
-      <div class="holiday-modal-flag">🇨🇦</div>
-      <h3>Closed for <em>Canada Day</em></h3>
+      <div class="holiday-modal-flag">☀️</div>
+      <div style="color:white;font-size:22px;font-weight:700;margin-bottom:0;">Summer Vacation</div>
     </div>
     <div class="holiday-modal-body">
-      <p>We are closed from Wednesday, July 1st through Saturday, July 4th inclusively. Our team will be back on Monday, July 6, 2026. For any emergency, please consult appropriate emergency resources.</p>
+      <p style="text-align:left;font-size:14px;">Clinique Santé IPS will be closed for summer vacation and will return on Monday, August 31, 2026.<br><br>
+      You can already book your back-to-school appointment through our online booking service.<br><br>
+      Emails received during the closure will be processed upon our return.<br><br>
+      For any situation requiring immediate attention, please contact Info-Santé at <strong>811</strong>. In case of emergency, call <strong>911</strong> or go to the nearest emergency room.</p>
       <button class="holiday-modal-btn" onclick="closeHolidayModal()">Got it</button>
     </div>
   </div>
@@ -874,12 +877,12 @@
 
 
   function closeHolidayModal() {
-    try { localStorage.setItem('holiday-modal-closed', 'true'); } catch(e) {}
+    try { localStorage.setItem('holiday-summer-2026', 'true'); } catch(e) {}
     var o = document.getElementById('holiday-overlay');
     if (o) o.classList.remove('show');
   }
   try {
-    if (!localStorage.getItem('holiday-modal-closed')) {
+    if (!localStorage.getItem('holiday-summer-2026')) {
       setTimeout(function() {
         var o = document.getElementById('holiday-overlay');
         if (o) o.classList.add('show');
