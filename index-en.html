@@ -331,23 +331,6 @@
 </style>
 </head>
 <body style="touch-action:pan-y;">
-<div class="holiday-overlay" id="holiday-overlay">
-  <div class="holiday-modal">
-    <div class="holiday-modal-top">
-      <button class="holiday-modal-close" onclick="closeHolidayModal()" aria-label="Close">×</button>
-      <div class="holiday-modal-flag">☀️</div>
-      <div style="color:white;font-size:22px;font-weight:700;margin-bottom:0;">Summer Vacation</div>
-    </div>
-    <div class="holiday-modal-body">
-      <p style="text-align:left;font-size:14px;">Clinique Santé IPS will be closed for summer vacation and will return on Monday, August 31, 2026.<br><br>
-      You can already book your back-to-school appointment through our online booking service.<br><br>
-      Emails received during the closure will be processed upon our return.<br><br>
-      For any situation requiring immediate attention, please contact Info-Santé at <strong>811</strong>. In case of emergency, call <strong>911</strong> or go to the nearest emergency room.</p>
-      <button class="holiday-modal-btn" onclick="closeHolidayModal()">Got it</button>
-    </div>
-  </div>
-</div>
-
 
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NZWV7332" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
@@ -875,20 +858,6 @@
   function goToSlide(n) { tSlide=n; updateSlider(); }
   setInterval(slideNext, 6000);
 
-
-  function closeHolidayModal() {
-    try { localStorage.setItem('holiday-summer-2026', 'true'); } catch(e) {}
-    var o = document.getElementById('holiday-overlay');
-    if (o) o.classList.remove('show');
-  }
-  try {
-    if (!localStorage.getItem('holiday-summer-2026')) {
-      setTimeout(function() {
-        var o = document.getElementById('holiday-overlay');
-        if (o) o.classList.add('show');
-      }, 600);
-    }
-  } catch(e) {}
 
   function toggleMenu() {
     var m = document.getElementById('mobile-menu');
